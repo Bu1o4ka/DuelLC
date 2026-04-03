@@ -1,0 +1,8 @@
+C:\Users\bulat\source\repos\DuelLC\DuelLC\bin\Debug\DuelLC.exe.config
+C:\Users\bulat\source\repos\DuelLC\DuelLC\bin\Debug\DuelLC.exe
+C:\Users\bulat\source\repos\DuelLC\DuelLC\bin\Debug\DuelLC.pdb
+C:\Users\bulat\source\repos\DuelLC\DuelLC\obj\Debug\DuelLC.csproj.AssemblyReference.cache
+C:\Users\bulat\source\repos\DuelLC\DuelLC\obj\Debug\DuelLC.csproj.CoreCompileInputs.cache
+C:\Users\bulat\source\repos\DuelLC\DuelLC\obj\Debug\DuelLC.exe
+C:\Users\bulat\source\repos\DuelLC\DuelLC\obj\Debug\DuelLC.pdb
+C:\Users\bulat\source\repos\DuelLC\DuelLC\obj\Debug\DuelLC.exe.config
